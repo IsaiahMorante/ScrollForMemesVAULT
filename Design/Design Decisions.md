@@ -19,4 +19,8 @@ Format:
 - Affects: [[note links]]
 ```
 
-(No decisions yet.)
+## 2026-12-19 – Simple start screen
+- Decided: a dark full-screen start screen with the title "Scroll For Memes", a big green Play button and a smaller Settings button. Play fades it out and starts the game. No sound, and no animation beyond the fade.
+- Why: Matthew asked for a simple start screen.
+- By: Matthew.
+- Affects: [[UI and Screens]]

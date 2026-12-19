@@ -13,7 +13,7 @@ Every screen and HUD element, what it shows and when. Most Roblox players are on
 | Screen | What it shows | Opened by | Status |
 | --- | --- | --- | --- |
 | HUD | | always on | Idea |
-| | | | |
+| Start screen | Dark full-screen background, the title "Scroll For Memes", a big green Play button and a smaller Settings button under it. Play fades the screen out and starts the game. No music, sound effects or other animation. | joining the game | Built |
 
 Status values: Idea, Planned, Built, Cut.
 
@@ -21,5 +21,8 @@ Status values: Idea, Planned, Built, Cut.
 - Buttons big enough for a thumb, nothing important in the screen corners where phones cut off.
 - Works with touch, mouse and keyboard, and gamepad.
 
+## Where it is in the code
+- Start screen: `StartScreenClientService` in the game repo, under `Modules/Systems/UI/StartScreenSystem`. As of 2026-12-19 it is on the branch `claude/start-screen`, not merged. Systems that begin with the game connect to its `Played` event.
+
 ## Open questions
--
+- What does the start screen's Settings button open? It does nothing yet.

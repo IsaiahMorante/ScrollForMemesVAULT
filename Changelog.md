@@ -10,6 +10,11 @@ Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
 
 # 2026-12-19
 
+## 2026-12-19 – Start screen
+- What: built the start screen in the game repo on the branch `claude/start-screen` (not merged). Settings has nothing to open yet. Added it to [[UI and Screens]] and [[Design Decisions]].
+- Who asked: Matthew, who approved the proposal first.
+- Checked: the place builds, and luau-lsp, selene and StyLua pass. Not yet playtested in Studio. The vault check was not run (no Node on this PC).
+
 ## 2026-12-19 – Setup steps assume repos are already cloned
 - What: members already have both repos cloned and their folders linked, so removed the clone and open-folder steps from [[Joining the Vault]] and [[Set Up Your Claude]]; the prompt now works from the existing ScrollForMemes folder.
 - Who asked: Isaiah.
