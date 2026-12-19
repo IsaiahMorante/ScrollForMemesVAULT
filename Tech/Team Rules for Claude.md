@@ -26,3 +26,9 @@ Standing rules every Claude session follows on Scroll For Memes, for every team 
 ## 4. UI and sound effects: approval first
 - Before building any UI design or sound effect, show the proposal (a mockup, a description or a sample).
 - Wait for the member's explicit approval. Build only what they approved.
+
+## 5. Scripts: edit in the Rojo repo only
+- Create, change and delete scripts only as files in the game code repo (ScrollForMemesRojo). Never edit a script directly in Studio, by hand or through the Roblox Studio MCP.
+- Why: Rojo syncs the files into Studio and overwrites script edits made there.
+- Use the Studio MCP only to inspect and test: read scripts and the game tree, playtest, check the output. If a test shows a fix is needed, make the fix in the repo file and let Rojo sync it.
+- Which branch Studio shows is covered in [[Rojo Ports]].

@@ -10,6 +10,11 @@ Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
 
 # 2026-12-19
 
+## 2026-12-19 – Team rule: scripts are edited in Rojo only
+- What: added rule 5 to [[Team Rules for Claude]]: scripts are edited only as files in ScrollForMemesRojo, never directly in Studio or through the Roblox Studio MCP, because Rojo overwrites those edits. The Studio MCP is only for inspecting and testing. Also added to CLAUDE.md, [[00 Tech Index]] and the prompts in [[Set Up Your Claude]].
+- Who asked: Matthew.
+- Checked: the game repo's CLAUDE.md already agrees. The vault check was not run (no Node on this PC). Members who already ran the setup prompt should run it again to pick up the rule.
+
 ## 2026-12-19 – Start screen
 - What: built the start screen in the game repo on the branch `claude/start-screen` (not merged). Settings has nothing to open yet. Added it to [[UI and Screens]] and [[Design Decisions]].
 - Who asked: Matthew, who approved the proposal first.

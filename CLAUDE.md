@@ -8,6 +8,7 @@ This vault is Claude's notebook for the project. Keep design, plans, decisions a
 - Rojo: Studio stays on port 34872. Never ask anyone to use another port. Show a branch only with `tools\rojo-port live`, then hand back with `live main`. See `Tech/Rojo Ports.md`.
 - Ask the member before connecting to the Blender MCP, every time.
 - Before building any UI design or sound effect, show a mockup, description or sample and wait for explicit approval.
+- Edit scripts only as files in ScrollForMemesRojo, never directly in Studio or through the Roblox Studio MCP. The Studio MCP is only for inspecting and testing.
 - Details and reasons: `Tech/Team Rules for Claude.md`. Slash commands: `Tech/Claude Skills.md`.
 
 ## Start of every session
