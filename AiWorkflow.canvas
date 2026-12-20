@@ -1,17 +1,20 @@
 {
 	"nodes":[
-		{"id":"b1ab21f6bdf41de9","x":-219,"y":-108,"width":79,"height":60,"type":"text","text":"Us"},
-		{"id":"67b55219f7439305","x":-241,"y":20,"width":123,"height":60,"type":"text","text":"Claude"},
 		{"id":"17a104ba835ae585","x":-304,"y":160,"width":250,"height":60,"type":"text","text":"Read Memory & Rules"},
-		{"id":"8325c792a3b5dadb","x":-272,"y":320,"width":186,"height":60,"type":"text","text":"Formulate a plan"},
-		{"id":"2ae32ad5f1eea6ee","x":-140,"y":0,"width":140,"height":80,"type":"text","text":"Memory Markdown File"},
-		{"id":"5a62e80a724f24a2","x":280,"y":20,"width":157,"height":60,"type":"text","text":"Obsidian Vault"}
+		{"id":"5a62e80a724f24a2","x":140,"y":160,"width":157,"height":60,"type":"text","text":"Obsidian Vault"},
+		{"id":"8325c792a3b5dadb","x":-272,"y":280,"width":186,"height":60,"type":"text","text":"Formulate a plan"},
+		{"id":"7e76b16c5df6205f","x":-304,"y":400,"width":250,"height":60,"type":"text","text":"Propose the plan and ask for confirmation"},
+		{"id":"67b55219f7439305","x":-241,"y":30,"width":123,"height":60,"type":"text","text":"Claude"},
+		{"id":"b1ab21f6bdf41de9","x":-219,"y":-100,"width":79,"height":60,"type":"text","text":"Us"},
+		{"id":"2ae32ad5f1eea6ee","x":-54,"y":20,"width":160,"height":80,"type":"text","text":"Memory Markdown File"}
 	],
 	"edges":[
 		{"id":"d8ae8d267fd976f7","fromNode":"b1ab21f6bdf41de9","fromSide":"bottom","toNode":"67b55219f7439305","toSide":"top"},
 		{"id":"9e2b7e7698a18cf8","fromNode":"67b55219f7439305","fromSide":"bottom","toNode":"17a104ba835ae585","toSide":"top"},
 		{"id":"73fdd883df074b82","fromNode":"2ae32ad5f1eea6ee","fromSide":"bottom","toNode":"17a104ba835ae585","toSide":"right"},
 		{"id":"597296fdb464e5af","fromNode":"5a62e80a724f24a2","fromSide":"left","toNode":"17a104ba835ae585","toSide":"right"},
-		{"id":"e6a39306f5ca6ec8","fromNode":"17a104ba835ae585","fromSide":"bottom","toNode":"8325c792a3b5dadb","toSide":"top"}
+		{"id":"e6a39306f5ca6ec8","fromNode":"17a104ba835ae585","fromSide":"bottom","toNode":"8325c792a3b5dadb","toSide":"top"},
+		{"id":"e629f0f3ed9aedc5","fromNode":"8325c792a3b5dadb","fromSide":"bottom","toNode":"7e76b16c5df6205f","toSide":"top"},
+		{"id":"e2bf40877588d8f8","fromNode":"7e76b16c5df6205f","fromSide":"left","toNode":"67b55219f7439305","toSide":"left"}
 	]
 }
