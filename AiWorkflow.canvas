@@ -1,5 +1,6 @@
 {
 	"nodes":[
+		{"id":"eb2103f49c495d62","x":-323,"y":558,"width":250,"height":60,"type":"text","text":""},
 		{"id":"17a104ba835ae585","x":-304,"y":160,"width":250,"height":60,"type":"text","text":"Read Memory & Rules"},
 		{"id":"8325c792a3b5dadb","x":-272,"y":280,"width":186,"height":60,"type":"text","text":"Formulate a plan"},
 		{"id":"7e76b16c5df6205f","x":-304,"y":400,"width":250,"height":60,"type":"text","text":"Propose the plan and ask for confirmation"},
