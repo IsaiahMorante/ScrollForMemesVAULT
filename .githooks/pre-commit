@@ -1,6 +1,8 @@
 #!/bin/sh
 # Refuses a commit that adds or changes a file over 1 MB.
 # Turn it on once per clone: git config core.hooksPath .githooks
+# Also registers the canvas merge driver (.gitattributes *.canvas), so members need no extra step.
+git config merge.canvas.driver >/dev/null || git config merge.canvas.driver "node Assets/tools/merge_canvas.js %O %A %B"
 limit=1048576
 list=$(mktemp) || exit 1
 # -z keeps spaces and odd characters safe; tr turns NULs into lines for read.

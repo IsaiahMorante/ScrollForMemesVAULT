@@ -29,7 +29,7 @@ Open a terminal in the vault folder and run once:
 ```
 git config core.hooksPath .githooks
 ```
-It refuses commits with a file over 1 MB, so the repo stays small.
+It refuses commits with a file over 1 MB, so the repo stays small. It also turns on the canvas merge, so several people can have a canvas such as [[AI Workflow.canvas|AI Workflow]] open without merge conflicts (needs Node installed).
 
 ## 3. Optional
 - Colors: the file list colors come with the vault (CSS snippet `vault-colors`, turned on for everyone). Check Settings > Appearance > CSS snippets shows it on.

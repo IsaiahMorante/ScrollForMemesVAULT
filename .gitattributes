@@ -11,3 +11,4 @@
 *.wav binary
 *.mp4 binary
 .githooks/* text eol=lf
+*.canvas merge=canvas

@@ -111,6 +111,8 @@ Also run `git config core.hooksPath .githooks` once in your copy of the vault. I
 
 Notes merge line by line (`*.md merge=union` in .gitattributes), so two people's edits to one note are both kept instead of stopping the sync.
 
+Canvases merge box by box (`*.canvas merge=canvas`, script `Assets/tools/merge_canvas.js`), so several people can open and move boxes in one canvas without a conflict. If two people change the same box within a minute, the last one to sync keeps theirs. The size check above also turns this on (it runs on your first commit), and it needs Node installed. On the phone app the canvas merges line by line as before.
+
 ## Two people on the same lines
 Both versions are kept, one after the other. Delete the one you don't want. Then check the front matter: each property must appear only once, or the tables misread it.
 

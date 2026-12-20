@@ -10,6 +10,11 @@ Jump to a day: [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|202
 
 # 2026-12-20
 
+## 2026-12-20 – Canvases merge without conflicts
+- What: Obsidian moves every box you touch to the end of the canvas file, so two people editing one canvas always edited the same lines and got a merge conflict. Added `Assets/tools/merge_canvas.js`, a merge for .canvas files that matches boxes and arrows by id, and `*.canvas merge=canvas` in .gitattributes. The shared pre-commit hook registers it, so anyone who ran `git config core.hooksPath .githooks` gets it on their next commit. Same box changed by two people within a minute: the last to sync keeps theirs. Documented in [[Vault Guide]] and [[Joining the Vault]].
+- Who asked: Isaiah, so several people can view [[AI Workflow.canvas|AI Workflow]].
+- Checked: the script's self-test passes, and a test repo merged two people's moves of different boxes in the AI Workflow canvas with both kept. Vault check passes. Needs Node on each PC. The phone app does not use it.
+
 ## 2026-12-20 – AI Workflow canvas tidied
 - What: laid out `Tech/AI Workflow.canvas` as one centered column with equal box widths and even spacing. The art tools sit in a row to the left, and VS Code sits on the right under the vault notes. Roblox Studio MCP sits beside Playtest. Colours: orange for approvals (Us, plan confirmation, UI/SFX approval, member review), cyan for tools, purple for vault notes, green for merge. No text or arrows changed.
 - Who asked: Isaiah.
