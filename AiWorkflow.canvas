@@ -8,7 +8,8 @@
 		{"id":"2ae32ad5f1eea6ee","x":-54,"y":20,"width":160,"height":80,"type":"text","text":"Memory Markdown File"},
 		{"id":"5a62e80a724f24a2","x":106,"y":160,"width":157,"height":60,"type":"text","text":"Obsidian Vault"},
 		{"id":"eb2103f49c495d62","x":-251,"y":520,"width":144,"height":60,"type":"text","text":"Start Building"},
-		{"id":"18ef02f0f662cb1e","x":-580,"y":740,"width":200,"height":60,"type":"text","text":"VSCode For Scripting"}
+		{"id":"18ef02f0f662cb1e","x":-580,"y":740,"width":200,"height":60,"type":"text","text":"VSCode For Scripting"},
+		{"id":"3796ddabce8e5b01","x":-605,"y":860,"width":250,"height":60,"type":"text","text":"Create a Branch in github with the changes"}
 	],
 	"edges":[
 		{"id":"d8ae8d267fd976f7","fromNode":"b1ab21f6bdf41de9","fromSide":"bottom","toNode":"67b55219f7439305","toSide":"top"},
@@ -19,6 +20,7 @@
 		{"id":"e629f0f3ed9aedc5","fromNode":"8325c792a3b5dadb","fromSide":"bottom","toNode":"7e76b16c5df6205f","toSide":"top"},
 		{"id":"e2bf40877588d8f8","fromNode":"7e76b16c5df6205f","fromSide":"left","toNode":"67b55219f7439305","toSide":"left"},
 		{"id":"bf1773951e6188c6","fromNode":"7e76b16c5df6205f","fromSide":"bottom","toNode":"eb2103f49c495d62","toSide":"top"},
-		{"id":"6492d7a45d1ab53d","fromNode":"18ef02f0f662cb1e","fromSide":"top","toNode":"eb2103f49c495d62","toSide":"bottom","label":"MCP SERVER"}
+		{"id":"6492d7a45d1ab53d","fromNode":"18ef02f0f662cb1e","fromSide":"top","toNode":"eb2103f49c495d62","toSide":"bottom","label":"MCP SERVER"},
+		{"id":"da75c51a49c0245c","fromNode":"18ef02f0f662cb1e","fromSide":"bottom","toNode":"3796ddabce8e5b01","toSide":"top"}
 	]
 }
