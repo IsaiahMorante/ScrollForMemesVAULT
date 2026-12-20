@@ -10,6 +10,11 @@ Jump to a day: [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|202
 
 # 2026-12-20
 
+## 2026-12-20 – AI Workflow canvas tidied
+- What: laid out `Tech/AI Workflow.canvas` as one centered column with equal box widths and even spacing. The art tools sit in a row to the left, and VS Code sits on the right under the vault notes. Roblox Studio MCP sits beside Playtest. Colours: orange for approvals (Us, plan confirmation, UI/SFX approval, member review), cyan for tools, purple for vault notes, green for merge. No text or arrows changed.
+- Who asked: Isaiah.
+- Checked: vault check passes. No boxes overlap; not yet looked at in Obsidian.
+
 ## 2026-12-20 – AI Workflow canvas reviewed and fixed
 - What: moved the AiWorkflow canvas from the top of the vault to `Tech/AI Workflow.canvas` and linked it from [[00 Tech Index]]. Fixed it to match the team rules: the session starts by pulling and reading CLAUDE.md, To Do and the newest Changelog day; the plan goes to the member for confirmation; UI and sound effects need an approved mockup or sample first; Blender is asked about every time; VS Code is labeled as editing files in ScrollForMemesRojo (it is not an MCP server); the Roblox Studio MCP is for inspecting and testing only; the end runs branch, live on 34872, playtest, hand back to main, log in the Changelog, push, member approves, merge into main. Substance Designer and Painter stay.
 - Who asked: Isaiah, who approved each fix.
