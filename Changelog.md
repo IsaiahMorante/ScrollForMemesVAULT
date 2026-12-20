@@ -10,8 +10,13 @@ Jump to a day: [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|202
 
 # 2026-12-20
 
+## 2026-12-20 – AI Workflow canvas reviewed and fixed
+- What: moved the AiWorkflow canvas from the top of the vault to `Tech/AI Workflow.canvas` and linked it from [[00 Tech Index]]. Fixed it to match the team rules: the session starts by pulling and reading CLAUDE.md, To Do and the newest Changelog day; the plan goes to the member for confirmation; UI and sound effects need an approved mockup or sample first; Blender is asked about every time; VS Code is labeled as editing files in ScrollForMemesRojo (it is not an MCP server); the Roblox Studio MCP is for inspecting and testing only; the end runs branch, live on 34872, playtest, hand back to main, log in the Changelog, push, member approves, merge into main. Substance Designer and Painter stay.
+- Who asked: Isaiah, who approved each fix.
+- Checked: vault check passes. The canvas JSON parses; not yet looked at in Obsidian.
+
 ## 2026-12-20 – Team rule: playtest a branch before pushing it
-- What: added rule 6 to [[Team Rules for Claude]]: every game branch is playtested in Studio (through `tools\rojo-port live` on 34872) before it is pushed. Also added to CLAUDE.md, [[Rojo Ports]] (the "Showing a branch" steps now end with the push), [[00 Tech Index]] and both prompts in [[Set Up Your Claude]]. The AiWorkflow canvas now goes: branch, live on 34872, playtest, hand back to main, push, merge.
+- What: added rule 6 to [[Team Rules for Claude]]: every game branch is playtested in Studio (through `tools\rojo-port live` on 34872) before it is pushed. Also added to CLAUDE.md, [[Rojo Ports]] (the "Showing a branch" steps now end with the push), [[00 Tech Index]] and both prompts in [[Set Up Your Claude]].
 - Who asked: Isaiah.
 - Checked: vault check passes. Members who already ran the setup prompt should run it again to pick up the rule.
 

@@ -21,5 +21,5 @@ The programs the team uses to make 3D art, and where the files go.
 - Screenshots and renders for notes: `Assets/Images`, under 1 MB (see [[Vault Guide]]).
 
 ## Open questions
-- Does Claude reach Substance Designer and Substance Painter through an MCP server, as the AiWorkflow canvas shows? Which server, and does it need the same ask-first rule as Blender?
+- Does Claude reach Substance Designer and Substance Painter through an MCP server, as the [[AI Workflow.canvas|AI Workflow]] canvas shows? Which server, and does it need the same ask-first rule as Blender?
 - How do finished textures get into the game (uploaded to Roblox, or stored in ScrollForMemesRojo)?
