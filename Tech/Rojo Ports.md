@@ -1,7 +1,7 @@
 ---
 tags: [tech, rojo]
 category: "Tech"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 # Rojo Ports
 
@@ -26,12 +26,15 @@ Run them from the game code repo's folder.
 From Claude's Bash: `cmd //c 'tools\rojo-port.cmd status'`. In VS Code: the tasks "Rojo: make this folder live" and "Rojo: status".
 
 ## Showing a branch in Studio
-1. Only when Studio is free and the member wants to see the branch.
+Do this before pushing any game branch (rule 6 in [[Team Rules for Claude]]), and when a member asks to see a branch.
+
+1. Only when Studio is free. If it is busy, wait for it.
 2. `tools\rojo-port live <worktree>`.
 3. Let the plugin reconnect. The Studio MCP can press Connect if it doesn't.
 4. Playtest.
 5. `tools\rojo-port live main` to hand it back.
 6. Tell the member in one line which branch is live now.
+7. Only now push the branch.
 
 ## Working in your own worktree
 Use `tools\rojo-port start` for a side port. Don't take 34872 for your own work.

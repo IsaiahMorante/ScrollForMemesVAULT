@@ -1,7 +1,7 @@
 ---
 tags: [tech, claude]
 category: "Tech"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 # Set Up Your Claude
 
@@ -19,7 +19,7 @@ Set me up to work on Scroll For Memes, a Roblox game, with the team's shared rul
 2. In both repos, run: git config core.hooksPath .githooks (if the repo has a .githooks folder).
 3. Read the vault's CLAUDE.md in full, then Tech/Team Rules for Claude.md, Tech/Rojo Ports.md and Tech/Claude Skills.md. Treat them as my standing instructions for this project.
 4. Copy the skills that Tech/Claude Skills.md says to copy for game work (showbranch, logchange) from the vault's .claude/skills/ into ~/.claude/skills/<name>/SKILL.md, so they work in the game repo too. Don't overwrite a skill I already have with a different text without asking.
-5. Save to your memory, in your own words, that for Scroll For Memes: the vault is where all notes, design and decisions go and its CLAUDE.md is read first; Studio's Rojo plugin stays on port 34872 and only tools\rojo-port live changes what it shows; always ask me before connecting to the Blender MCP; and always show me a proposal and wait for my approval before building any UI design or sound effect; and edit scripts only as files in ScrollForMemesRojo, never directly in Studio or through the Roblox Studio MCP, which is only for inspecting and testing.
+5. Save to your memory, in your own words, that for Scroll For Memes: the vault is where all notes, design and decisions go and its CLAUDE.md is read first; Studio's Rojo plugin stays on port 34872 and only tools\rojo-port live changes what it shows; always ask me before connecting to the Blender MCP; and always show me a proposal and wait for my approval before building any UI design or sound effect; and edit scripts only as files in ScrollForMemesRojo, never directly in Studio or through the Roblox Studio MCP, which is only for inspecting and testing; and playtest every game branch in Studio before pushing it.
 6. In the game repo, follow its README for the one-time tool setup (rokit install, pesde install, recommended VS Code extensions), and tell me anything I must do by hand.
 7. In the vault, if .obsidian/graph.json does not exist yet, copy Assets/tools/graph-preset.json to .obsidian/graph.json (it is git-ignored, so this changes nothing shared).
 
@@ -40,13 +40,14 @@ Standing rules:
 - Ask me before using Blender or the Blender MCP for a model.
 - Before building any UI design or sound effect, show me a mockup, description or sample and wait for my approval.
 - Scripts are edited only as files in the Rojo repo, never directly in Studio or through the Roblox Studio MCP, which is only for inspecting and testing.
+- Every game branch is playtested in Studio before it is pushed.
 - Write plainly: short sentences, dates as YYYY-MM-DD (UTC).
 ```
 
 Add the vault's CLAUDE.md and the notes you work on most as project files, and replace them when they change.
 
 ## Check it worked
-- Ask Claude "what are the team rules for this project?" It should list the five rules in [[Team Rules for Claude]].
+- Ask Claude "what are the team rules for this project?" It should list the six rules in [[Team Rules for Claude]].
 - In the game repo, `/showbranch` and `/logchange` appear when you type `/`.
 
 When the rules or skills change, run the Claude Code prompt again. It skips what is already done.

@@ -6,7 +6,19 @@ category: "Home"
 
 Back to [[Home]]
 
-Jump to a day: [[Changelog#2026-12-19|2026-12-19]]
+Jump to a day: [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|2026-12-19]]
+
+# 2026-12-20
+
+## 2026-12-20 – Team rule: playtest a branch before pushing it
+- What: added rule 6 to [[Team Rules for Claude]]: every game branch is playtested in Studio (through `tools\rojo-port live` on 34872) before it is pushed. Also added to CLAUDE.md, [[Rojo Ports]] (the "Showing a branch" steps now end with the push), [[00 Tech Index]] and both prompts in [[Set Up Your Claude]]. The AiWorkflow canvas now goes: branch, live on 34872, playtest, hand back to main, push, merge.
+- Who asked: Isaiah.
+- Checked: vault check passes. Members who already ran the setup prompt should run it again to pick up the rule.
+
+## 2026-12-20 – Art tools note
+- What: added [[Art Tools]]: Blender for models, Substance Designer and Substance Painter for textures, and where the files go. Open questions list what is not known yet (a Substance MCP, how textures reach the game).
+- Who asked: Isaiah, who confirmed the team uses both Substance tools.
+- Checked: vault check passes.
 
 # 2026-12-19
 

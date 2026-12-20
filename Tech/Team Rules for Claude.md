@@ -1,7 +1,7 @@
 ---
 tags: [tech, claude]
 category: "Tech"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 # Team Rules for Claude
 
@@ -32,3 +32,10 @@ Standing rules every Claude session follows on Scroll For Memes, for every team 
 - Why: Rojo syncs the files into Studio and overwrites script edits made there.
 - Use the Studio MCP only to inspect and test: read scripts and the game tree, playtest, check the output. If a test shows a fix is needed, make the fix in the repo file and let Rojo sync it.
 - Which branch Studio shows is covered in [[Rojo Ports]].
+
+## 6. Playtest a branch before you push it
+- Before pushing a game branch to GitHub, playtest it in Studio. Show it on 34872 with `tools\rojo-port live <worktree>`, playtest, then hand Studio back with `tools\rojo-port live main`. The steps are in [[Rojo Ports]].
+- If Studio is busy, wait for it (see "Sharing one tool" in [[Testing and Debug]]). Don't push an untested branch.
+- If a branch can't be playtested, don't push it. Tell the member why and ask what to do.
+- Say in the Changelog entry what you playtested.
+- Why: Isaiah asked on 2026-12-20 for every branch to be playtested before it is pushed.
