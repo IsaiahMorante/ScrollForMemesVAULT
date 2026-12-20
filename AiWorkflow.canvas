@@ -13,7 +13,9 @@
 		{"id":"75448c1c7834cadb","x":440,"y":740,"width":272,"height":60,"type":"text","text":"Substance Designer for Textures"},
 		{"id":"5146a218a5c01f22","x":760,"y":740,"width":266,"height":60,"type":"text","text":"Substance Painter For Textures"},
 		{"id":"3796ddabce8e5b01","x":-304,"y":960,"width":250,"height":60,"type":"text","text":"Create a github branch with the changes"},
-		{"id":"4b38a0a5e129c881","x":-257,"y":1100,"width":156,"height":60,"type":"text","text":"Merge Branch"}
+		{"id":"4b38a0a5e129c881","x":-257,"y":1100,"width":156,"height":60,"type":"text","text":"Merge Branch"},
+		{"id":"8459f0b3160c637d","x":-306,"y":1240,"width":255,"height":60,"type":"text","text":"Rojo Syncs VSCode & Roblox"},
+		{"id":"a698da53b5af7e12","x":-235,"y":1380,"width":113,"height":60,"type":"text","text":"Playtest"}
 	],
 	"edges":[
 		{"id":"d8ae8d267fd976f7","fromNode":"b1ab21f6bdf41de9","fromSide":"bottom","toNode":"67b55219f7439305","toSide":"top"},
@@ -33,6 +35,8 @@
 		{"id":"4b765cd45c72f4cd","fromNode":"a3614be5f255801c","fromSide":"bottom","toNode":"3796ddabce8e5b01","toSide":"top"},
 		{"id":"e489716e28e8af0c","fromNode":"75448c1c7834cadb","fromSide":"bottom","toNode":"3796ddabce8e5b01","toSide":"top"},
 		{"id":"53a3c4ba9cde19af","fromNode":"5146a218a5c01f22","fromSide":"bottom","toNode":"3796ddabce8e5b01","toSide":"top"},
-		{"id":"f63f092d270e4e9d","fromNode":"3796ddabce8e5b01","fromSide":"bottom","toNode":"4b38a0a5e129c881","toSide":"top"}
+		{"id":"f63f092d270e4e9d","fromNode":"3796ddabce8e5b01","fromSide":"bottom","toNode":"4b38a0a5e129c881","toSide":"top"},
+		{"id":"61a351faf5b969d6","fromNode":"4b38a0a5e129c881","fromSide":"bottom","toNode":"8459f0b3160c637d","toSide":"top"},
+		{"id":"8d3dc1b69d9b7811","fromNode":"8459f0b3160c637d","fromSide":"bottom","toNode":"a698da53b5af7e12","toSide":"top"}
 	]
 }
