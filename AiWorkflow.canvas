@@ -9,7 +9,7 @@
 		{"id":"5a62e80a724f24a2","x":106,"y":160,"width":157,"height":60,"type":"text","text":"Obsidian Vault"},
 		{"id":"eb2103f49c495d62","x":-251,"y":520,"width":144,"height":60,"type":"text","text":"Start Building"},
 		{"id":"18ef02f0f662cb1e","x":-580,"y":740,"width":200,"height":60,"type":"text","text":"VSCode For Scripting"},
-		{"id":"3796ddabce8e5b01","x":-605,"y":860,"width":250,"height":60,"type":"text","text":"Create a Branch in github with the changes"}
+		{"id":"3796ddabce8e5b01","x":-605,"y":860,"width":250,"height":60,"type":"text","text":"Create a github branch with the changes"}
 	],
 	"edges":[
 		{"id":"d8ae8d267fd976f7","fromNode":"b1ab21f6bdf41de9","fromSide":"bottom","toNode":"67b55219f7439305","toSide":"top"},
