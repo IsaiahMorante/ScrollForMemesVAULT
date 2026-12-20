@@ -5,11 +5,8 @@
 		{"id":"7e76b16c5df6205f","type":"text","text":"Propose the plan and ask for confirmation","x":-170,"y":360,"width":340,"height":60,"color":"2"},
 		{"id":"67b55219f7439305","type":"text","text":"Claude","x":-80,"y":-20,"width":160,"height":60},
 		{"id":"b1ab21f6bdf41de9","type":"text","text":"Us","x":-80,"y":-140,"width":160,"height":60,"color":"2"},
-		{"id":"2ae32ad5f1eea6ee","type":"text","text":"Vault CLAUDE.md and Team Rules for Claude","x":320,"y":-20,"width":260,"height":80,"color":"6"},
-		{"id":"5a62e80a724f24a2","type":"text","text":"Obsidian Vault","x":320,"y":110,"width":260,"height":60,"color":"6"},
 		{"id":"eb2103f49c495d62","type":"text","text":"Start Building","x":-170,"y":620,"width":340,"height":60},
 		{"id":"a3614be5f255801c","type":"text","text":"Blender For Modeling","x":-880,"y":780,"width":260,"height":80,"color":"5"},
-		{"id":"18ef02f0f662cb1e","type":"text","text":"VS Code: edit script files in ScrollForMemesRojo","x":320,"y":780,"width":260,"height":80,"color":"5"},
 		{"id":"75448c1c7834cadb","type":"text","text":"Substance Designer for Textures","x":-590,"y":780,"width":260,"height":80,"color":"5"},
 		{"id":"5146a218a5c01f22","type":"text","text":"Substance Painter For Textures","x":-300,"y":780,"width":260,"height":80,"color":"5"},
 		{"id":"3796ddabce8e5b01","type":"text","text":"Create a branch with the changes (not pushed yet)","x":-170,"y":960,"width":340,"height":60},
@@ -21,7 +18,10 @@
 		{"id":"d2b8f6e1c3a45b01","type":"text","text":"UI or sound effect? Show a mockup or sample and wait for approval","x":-170,"y":480,"width":340,"height":80,"color":"2"},
 		{"id":"d2b8f6e1c3a45b05","type":"text","text":"Log in Changelog and update vault notes","x":-170,"y":1440,"width":340,"height":60,"color":"6"},
 		{"id":"d2b8f6e1c3a45b06","type":"text","text":"Member reviews and approves","x":-170,"y":1680,"width":340,"height":60,"color":"2"},
-		{"id":"d2b8f6e1c3a45b03","type":"text","text":"Roblox Studio MCP: inspect and test only, never edit scripts","x":-590,"y":1185,"width":260,"height":90,"color":"5"}
+		{"id":"d2b8f6e1c3a45b03","type":"text","text":"Roblox Studio MCP: inspect and test only, never edit scripts","x":-590,"y":1185,"width":260,"height":90,"color":"5"},
+		{"id":"5a62e80a724f24a2","type":"text","text":"Obsidian Vault","x":500,"y":110,"width":260,"height":60,"color":"6"},
+		{"id":"18ef02f0f662cb1e","type":"text","text":"VS Code: edit script files in ScrollForMemesRojo","x":350,"y":780,"width":260,"height":80,"color":"5"},
+		{"id":"2ae32ad5f1eea6ee","type":"text","text":"Vault CLAUDE.md and Team Rules for Claude","x":220,"y":20,"width":260,"height":80,"color":"6"}
 	],
 	"edges":[
 		{"id":"d8ae8d267fd976f7","fromNode":"b1ab21f6bdf41de9","fromSide":"bottom","toNode":"67b55219f7439305","toSide":"top"},
