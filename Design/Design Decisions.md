@@ -2,7 +2,7 @@
 tags: [design]
 category: "Design"
 status: Draft
-updated: "2026-12-19"
+updated: "2026-12-21"
 ---
 # Design Decisions
 
@@ -18,6 +18,24 @@ Format:
 - By: who decided.
 - Affects: [[note links]]
 ```
+
+## 2026-12-21 – Memes walk in a sunken valley of worlds
+- Decided: the scrolling area is a long valley below the hub, split into many worlds with their own memes. The four squares in the hub are pens for caught memes.
+- Why: Matthew wants it to look and work like his reference games. It replaces the flat, shorter area and the four shop lots from the first version.
+- By: Matthew.
+- Affects: [[Starting Area]], [[Scroll to Catch]]
+
+## 2026-12-21 – Timed scroll to catch memes
+- Decided: the player times a click on a moving bar to scroll. The scroll goes through the phone and launches something that catches a walking meme. Memes have rarities.
+- Why: it combines the two reference games Matthew and his partner like. Whether timing gives distance or luck is left for later.
+- By: Matthew.
+- Affects: [[Scroll to Catch]], [[Core Loop]], [[Mechanics]]
+
+## 2026-12-21 – Bright blocky map style
+- Decided: checkered grass, dirt cliffs, studs on everything, saturated colors, with a giant blank phone in the hub and blocked gateways for future areas.
+- Why: Matthew's reference screenshots. He approved the layout before it was built.
+- By: Matthew.
+- Affects: [[Starting Area]]
 
 ## 2026-12-19 – Simple start screen
 - Decided: a dark full-screen start screen with the title "Scroll For Memes", a big green Play button and a smaller Settings button. Play fades it out and starts the game. No sound, and no animation beyond the fade.

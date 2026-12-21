@@ -6,7 +6,15 @@ category: "Home"
 
 Back to [[Home]]
 
-Jump to a day: [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|2026-12-19]]
+Jump to a day: [[Changelog#2026-12-21|2026-12-21]] · [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|2026-12-19]]
+
+# 2026-12-21
+
+## 2026-12-21 – Starting area and the scroll to catch direction
+- What: built the starting area in the game repo on the branch `claude/starting-area` (not merged): hub, phone, four meme pens, and a sunken valley of 12 worlds. Added [[Starting Area]] and [[Scroll to Catch]], three entries in [[Design Decisions]], and lines in [[Mechanics]] and [[Core Loop]].
+- Who asked: Matthew, who approved the layout, then asked for the valley, the worlds and the pens.
+- Where: synced into the "Scroll For Memes" place of the R3 Interactive group at Matthew's request, and not published. The old baseplate and default Atmosphere were removed there. Studio's live port 34872 serves `claude/starting-area`, so the start screen (branch `claude/start-screen`) does not show in Studio for now.
+- Checked: playtested in that place. No holes in the hub or valley floor, the stairs work, dropping in does no damage, and a pen can be entered. Selene and StyLua pass. Not tested on a phone. The vault check was not run (no Node on this PC).
 
 # 2026-12-20
 
