@@ -6,7 +6,15 @@ category: "Home"
 
 Back to [[Home]]
 
-Jump to a day: [[Changelog#2026-12-22|2026-12-22]] · [[Changelog#2026-12-21|2026-12-21]] · [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|2026-12-19]]
+Jump to a day: [[Changelog#2026-12-23|2026-12-23]] · [[Changelog#2026-12-22|2026-12-22]] · [[Changelog#2026-12-21|2026-12-21]] · [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|2026-12-19]]
+
+# 2026-12-23
+
+## 2026-12-23 – Leaderboard counting and saving
+- What: added the code that counts, saves and ranks Scroll Power, Money Generated and Memes Caught, on the branch `claude/starting-area` (not merged). The boards themselves are not built, their look is waiting for Matthew's approval. Added [[Leaderboards]].
+- Who asked: Matthew, who also decided the boards go flush against one of the mountains.
+- Where: synced into the "Scroll For Memes" place, not published.
+- Checked: 7 specs pass. In a Studio test run, stats added to a player showed up in the top 10 of each board. Selene, StyLua and luau-lsp pass. Real saving is not tested, because Studio access to API services is off. The vault check was not run (no Node on this PC).
 
 # 2026-12-22
 
