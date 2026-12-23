@@ -19,6 +19,12 @@ Format:
 - Affects: [[note links]]
 ```
 
+## 2026-12-22 – Pens near the scrolling area, no phone statue
+- Decided: the row of six pens sits close to the scrolling area with a bit of room between them. The giant phone statue and the gray stairs out of the valley are gone.
+- Why: Matthew asked for it.
+- By: Matthew.
+- Affects: [[Starting Area]]
+
 ## 2026-12-22 – Six meme pens in one row
 - Decided: six pens lined up in one row, close together with room between them, in a bigger hub. The rock piles are gone and the mountain is solid. This replaces the four corner pens and the two blocked gateways.
 - Why: Matthew asked for it, and picked one row of six over two rows of three.

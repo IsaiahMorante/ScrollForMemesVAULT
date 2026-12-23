@@ -14,16 +14,16 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 
 ## Hub
 - 448 x 320 studs of grass with stepped dirt cliffs all the way around, open only to the north where the valley starts. North is -Z.
-- Six fenced meme pens in one row along the south side, 48 x 64 studs each with 24 studs between them. Caught memes will go there. Each has its own color, a gate facing the phone, and a blank board.
-- A path runs past the pen gates. Spawn is in front of the pens, facing the giant blank phone and the valley behind it.
+- Six fenced meme pens in one row near the scrolling area, 96 studs back from the orange launch line, 48 x 64 studs each with 24 studs between them. Caught memes will go there. Each has its own color, a gate facing the valley, and a blank board.
+- A path runs past the pen gates. Spawn is between the pens and the launch line, facing the valley.
 - The west and east gateways and their rock piles were removed on 2026-12-22. A new area would need an opening cut in the cliffs again.
-- There are no shop spots. There is open grass on both sides of the phone.
+- There are no shop spots. There is a large open field behind the pens.
 
 ![[starting-area-pens.jpg]]
 
 ## Valley
 - Starts at the orange launch line on the hub's north edge. The floor is 32 studs below the hub, 160 wide and 1,920 long.
-- Players can drop in. Stairs on the west side lead back up.
+- Players can drop in. There is no way to walk back up since the stairs were removed on 2026-12-22.
 - 12 worlds of 160 studs each, nearest first: Meadow, Blossom, Savanna, Jungle, Desert, Snow, Swamp, Ocean, Mushroom, Candy, Volcano, Crystal. Matthew asked for many worlds. Claude picked the names, themes and order, so they are open to change.
 - The middle 100 studs or so stay clear for walking memes. Each world has four cave mouths in its walls, decoration only.
 
@@ -37,6 +37,7 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 - About 3,400 parts. The stud look comes from two materials in MaterialService, `Studs` and `StudsChecker`.
 
 ## Open questions
+- Should players be able to go down into the valley, and how do they get back up?
 - Is each pen for one player, or shared?
 - Where do the shops go, and what do they sell?
 - How does it run on a phone? Not tested yet.

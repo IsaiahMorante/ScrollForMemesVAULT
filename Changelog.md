@@ -10,6 +10,12 @@ Jump to a day: [[Changelog#2026-12-22|2026-12-22]] · [[Changelog#2026-12-21|202
 
 # 2026-12-22
 
+## 2026-12-22 – Pens moved near the scrolling area
+- What: on the branch `claude/starting-area` (not merged), moved the six pens and the spawn near the launch line, and removed the phone statue and the valley stairs. Updated [[Starting Area]] and [[Design Decisions]].
+- Who asked: Matthew. They also reported their character moving by itself when the game loads. No script in the place moves characters. The movement came from Claude's playtests, which walked the character around in the same Studio window.
+- Where: synced into the "Scroll For Memes" place, not published.
+- Checked: loaded the game with no input and the character stayed still for 10 seconds. No holes in the floor, nothing overlaps the pens. Selene and StyLua pass. The moved pens were not walked through again. Not tested on a phone. The vault check was not run (no Node on this PC).
+
 ## 2026-12-22 – Six meme pens in one row
 - What: on the branch `claude/starting-area` (not merged), the hub grew to 448 x 320 studs, six pens in one row replaced the four corner pens, and the rock piles became solid mountain. Updated [[Starting Area]] and [[Design Decisions]].
 - Who asked: Matthew. They also want changes put into the current Studio project from now on.
