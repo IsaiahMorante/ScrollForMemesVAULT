@@ -10,6 +10,12 @@ Jump to a day: [[Changelog#2026-12-22|2026-12-22]] · [[Changelog#2026-12-21|202
 
 # 2026-12-22
 
+## 2026-12-22 – Whole map at half the size
+- What: on the branch `claude/starting-area` (not merged), scaled the map, the stud texture and the spawn pad to one half. Same layout. The sizes in older entries are from before this. Updated [[Starting Area]] and [[Design Decisions]].
+- Who asked: Matthew, with a screenshot of their character at a pen.
+- Where: synced into the "Scroll For Memes" place, not published.
+- Checked: compared with a character in a test run, no holes in the floor. Selene and StyLua pass. The first ledge beside the launch line is now 4 studs up, low enough to jump on. Not tested on a phone. The vault check was not run (no Node on this PC).
+
 ## 2026-12-22 – Mountain moved up behind the pens
 - What: on the branch `claude/starting-area` (not merged), the south mountain now stands 12 studs behind the six pens, and the pens moved 4 studs back. The empty field is gone, so the hub is 448 x 144 studs. Updated [[Starting Area]].
 - Who asked: Matthew.

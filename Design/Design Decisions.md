@@ -19,6 +19,12 @@ Format:
 - Affects: [[note links]]
 ```
 
+## 2026-12-22 – Map at half the size
+- Decided: everything built so far is half as big, so it looks natural next to a character. The layout stays the same.
+- Why: Matthew saw their character next to a pen and everything looked too big.
+- By: Matthew. Claude picked one half.
+- Affects: [[Starting Area]]
+
 ## 2026-12-22 – Pens near the scrolling area, no phone statue
 - Decided: the row of six pens sits close to the scrolling area with a bit of room between them. The giant phone statue and the gray stairs out of the valley are gone.
 - Why: Matthew asked for it.
