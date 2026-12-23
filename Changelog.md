@@ -10,10 +10,11 @@ Jump to a day: [[Changelog#2026-12-23|2026-12-23]] · [[Changelog#2026-12-22|202
 
 # 2026-12-23
 
-## 2026-12-23 – Meme index mockup
-- What: drew a mockup of the Index button and the meme index, and added it to [[UI and Screens]]. Nothing is built, the look is waiting for approval.
-- Who asked: Matthew, with screenshots of a reference game.
-- Checked: only a picture, not made in Studio. The vault check was not run (no Node on this PC).
+## 2026-12-23 – Meme index
+- What: on the branch `claude/starting-area` (not merged), added the Index button and the meme index. Cards show the 3D models, which are still gray blocks until the real memes are made. Added the Studio-only chat command `/findmeme`. Updated [[UI and Screens]] and [[Design Decisions]].
+- Who asked: Matthew, who approved the mockup and wants 3D renders of the memes on the cards, not pictures of animals.
+- Where: synced into the "Scroll For Memes" place, not published.
+- Checked: in a Studio test run, opening, closing, scrolling, picking a card and unlocking worked. Phone size was only checked by shrinking the menu, not on a phone. Gamepad was not tested. Selene, StyLua and luau-lsp pass. The vault check was not run (no Node on this PC).
 
 ## 2026-12-23 – Memes walk between the tunnels
 - What: on the branch `claude/starting-area` (not merged), memes now spawn in all 12 worlds and walk from tunnel to tunnel, first tunnels left to right and second right to left. They are plain gray blocks until Matthew approves the look. Added [[Memes and Rarities]], and updated [[Starting Area]], [[Mechanics]] and [[Design Decisions]].

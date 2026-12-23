@@ -19,6 +19,12 @@ Format:
 - Affects: [[note links]]
 ```
 
+## 2026-12-23 – Meme index with 3D memes
+- Decided: an Index button on the side of the screen opens a list of the memes in each world. Cards show 3D renders of the memes, not pictures of animals. Memes not caught yet are black shapes.
+- Why: Matthew asked for it, with screenshots of a reference game.
+- By: Matthew, who approved the mockup. Claude picked the colors.
+- Affects: [[UI and Screens]]
+
 ## 2026-12-23 – Eight memes per world, tunnel to tunnel
 - Decided: each of the 12 worlds has 8 different memes, with rarer mixes farther out. They walk from one tunnel to the one across, first tunnels left to right, second right to left, and disappear if nobody catches them. The rarity shows above each meme in its color.
 - Why: Matthew asked for it, with a screenshot of a reference game.
