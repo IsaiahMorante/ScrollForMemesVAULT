@@ -2,7 +2,7 @@
 tags: [design]
 category: "Design"
 status: Draft
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 # Design Decisions
 
@@ -18,6 +18,12 @@ Format:
 - By: who decided.
 - Affects: [[note links]]
 ```
+
+## 2026-12-22 – Six meme pens in one row
+- Decided: six pens lined up in one row, close together with room between them, in a bigger hub. The rock piles are gone and the mountain is solid. This replaces the four corner pens and the two blocked gateways.
+- Why: Matthew asked for it, and picked one row of six over two rows of three.
+- By: Matthew.
+- Affects: [[Starting Area]]
 
 ## 2026-12-21 – Memes walk in a sunken valley of worlds
 - Decided: the scrolling area is a long valley below the hub, split into many worlds with their own memes. The four squares in the hub are pens for caught memes.

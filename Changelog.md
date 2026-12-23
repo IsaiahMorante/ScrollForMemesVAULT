@@ -6,7 +6,15 @@ category: "Home"
 
 Back to [[Home]]
 
-Jump to a day: [[Changelog#2026-12-21|2026-12-21]] · [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|2026-12-19]]
+Jump to a day: [[Changelog#2026-12-22|2026-12-22]] · [[Changelog#2026-12-21|2026-12-21]] · [[Changelog#2026-12-20|2026-12-20]] · [[Changelog#2026-12-19|2026-12-19]]
+
+# 2026-12-22
+
+## 2026-12-22 – Six meme pens in one row
+- What: on the branch `claude/starting-area` (not merged), the hub grew to 448 x 320 studs, six pens in one row replaced the four corner pens, and the rock piles became solid mountain. Updated [[Starting Area]] and [[Design Decisions]].
+- Who asked: Matthew. They also want changes put into the current Studio project from now on.
+- Where: synced into the "Scroll For Memes" place, not published. Port 34872 was switched from `claude/start-screen` to `claude/starting-area` with Matthew's OK and left there, so the start screen does not show in Studio for now.
+- Checked: playtested in that place. All six pens can be entered, the valley stairs work, dropping in does no damage, and the floor has no holes. Selene and StyLua pass. Not tested on a phone. The vault check was not run (no Node on this PC).
 
 # 2026-12-21
 

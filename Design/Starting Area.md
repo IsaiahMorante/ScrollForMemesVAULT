@@ -2,7 +2,7 @@
 tags: [design]
 category: "Design"
 status: Built
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 # Starting Area
 
@@ -13,11 +13,13 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 ![[starting-area-overview.jpg]]
 
 ## Hub
-- 256 x 256 studs of grass with stepped dirt cliffs around it. North is -Z.
-- Spawn is at the south end, facing the giant blank phone in the middle and the valley behind it.
-- Four fenced meme pens, one per corner. Caught memes will go there. Each has a gate and a blank board.
-- The west and east gateways are kept for future areas. Rocks block them. Delete a gate's `Blockade` model to open it.
-- There are no shop spots now, because the pens took the four squares. There is free grass beside the west and east paths.
+- 448 x 320 studs of grass with stepped dirt cliffs all the way around, open only to the north where the valley starts. North is -Z.
+- Six fenced meme pens in one row along the south side, 48 x 64 studs each with 24 studs between them. Caught memes will go there. Each has its own color, a gate facing the phone, and a blank board.
+- A path runs past the pen gates. Spawn is in front of the pens, facing the giant blank phone and the valley behind it.
+- The west and east gateways and their rock piles were removed on 2026-12-22. A new area would need an opening cut in the cliffs again.
+- There are no shop spots. There is open grass on both sides of the phone.
+
+![[starting-area-pens.jpg]]
 
 ## Valley
 - Starts at the orange launch line on the hub's north edge. The floor is 32 studs below the hub, 160 wide and 1,920 long.
@@ -29,10 +31,10 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 ![[starting-area-far-worlds.jpg]]
 
 ## How it is built
-- In ScrollForMemesRojo on the branch `claude/starting-area`, not merged as of 2026-12-21.
+- In ScrollForMemesRojo on the branch `claude/starting-area`, not merged as of 2026-12-22.
 - `tools/map/build-starting-area.luau` writes `StartingArea.rbxm`. `tools/map/worlds.luau` lists the worlds: add an entry to add a world. Run `lune run tools/map/build-starting-area` after a change.
 - Don't edit StartingArea by hand in Studio. The next run or sync replaces it.
-- About 2,800 parts. The stud look comes from two materials in MaterialService, `Studs` and `StudsChecker`.
+- About 3,400 parts. The stud look comes from two materials in MaterialService, `Studs` and `StudsChecker`.
 
 ## Open questions
 - Is each pen for one player, or shared?
