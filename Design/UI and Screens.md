@@ -14,6 +14,7 @@ Every screen and HUD element, what it shows and when. Most Roblox players are on
 | --- | --- | --- | --- |
 | HUD | | always on | Idea |
 | Leaderboards | Three boards in the world: the top 10 of all time for Scroll Power, Money Generated and Memes Caught. Gold, silver and bronze for the top 3. See [[Leaderboards]]. | always visible in the hub | Built |
+| Meme index | The memes of each world, 8 per world. Look not approved yet, see Open questions. | Index button on the side of the screen | Planned |
 | Start screen | Dark full-screen background, the title "Scroll For Memes", a big green Play button and a smaller Settings button under it. Play fades the screen out and starts the game. No music, sound effects or other animation. | joining the game | Built |
 
 Status values: Idea, Planned, Built, Cut.
@@ -27,3 +28,6 @@ Status values: Idea, Planned, Built, Cut.
 
 ## Open questions
 - What does the start screen's Settings button open? It does nothing yet.
+- Meme index look: Matthew asked for the button and for memes shown per world on 2026-12-23. Claude's mockup is waiting for approval. In it, memes the player hasn't caught show as black shapes named ???, with progress per world. Names and shapes in the picture are stand-ins.
+
+![[index-mockup.jpg]]

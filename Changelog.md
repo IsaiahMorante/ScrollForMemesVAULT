@@ -10,6 +10,11 @@ Jump to a day: [[Changelog#2026-12-23|2026-12-23]] · [[Changelog#2026-12-22|202
 
 # 2026-12-23
 
+## 2026-12-23 – Meme index mockup
+- What: drew a mockup of the Index button and the meme index, and added it to [[UI and Screens]]. Nothing is built, the look is waiting for approval.
+- Who asked: Matthew, with screenshots of a reference game.
+- Checked: only a picture, not made in Studio. The vault check was not run (no Node on this PC).
+
 ## 2026-12-23 – Memes walk between the tunnels
 - What: on the branch `claude/starting-area` (not merged), memes now spawn in all 12 worlds and walk from tunnel to tunnel, first tunnels left to right and second right to left. They are plain gray blocks until Matthew approves the look. Added [[Memes and Rarities]], and updated [[Starting Area]], [[Mechanics]] and [[Design Decisions]].
 - Who asked: Matthew.
