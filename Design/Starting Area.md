@@ -13,11 +13,11 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 ![[starting-area-overview.jpg]]
 
 ## Hub
-- 448 x 320 studs of grass with stepped dirt cliffs all the way around, open only to the north where the valley starts. North is -Z.
-- Six fenced meme pens in one row near the scrolling area, 96 studs back from the orange launch line, 48 x 64 studs each with 24 studs between them. Caught memes will go there. Each has its own color, a gate facing the valley, and a blank board.
+- 448 x 144 studs of grass with stepped dirt cliffs all the way around, open only to the north where the valley starts. North is -Z.
+- Six fenced meme pens in one row near the scrolling area, 100 studs back from the orange launch line and right in front of the south mountain, 48 x 64 studs each with 24 studs between them. Caught memes will go there. Each has its own color, a gate facing the valley, and a blank board.
 - A path runs past the pen gates. Spawn is between the pens and the launch line, facing the valley.
 - The west and east gateways and their rock piles were removed on 2026-12-22. A new area would need an opening cut in the cliffs again.
-- There are no shop spots. There is a large open field behind the pens.
+- There are no shop spots, and no open field for them since the mountain moved up behind the pens on 2026-12-22.
 
 ![[starting-area-pens.jpg]]
 
@@ -34,7 +34,7 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 - In ScrollForMemesRojo on the branch `claude/starting-area`, not merged as of 2026-12-22.
 - `tools/map/build-starting-area.luau` writes `StartingArea.rbxm`. `tools/map/worlds.luau` lists the worlds: add an entry to add a world. Run `lune run tools/map/build-starting-area` after a change.
 - Don't edit StartingArea by hand in Studio. The next run or sync replaces it.
-- About 3,400 parts. The stud look comes from two materials in MaterialService, `Studs` and `StudsChecker`.
+- About 2,900 parts. The stud look comes from two materials in MaterialService, `Studs` and `StudsChecker`.
 
 ## Open questions
 - Should players be able to go down into the valley, and how do they get back up?

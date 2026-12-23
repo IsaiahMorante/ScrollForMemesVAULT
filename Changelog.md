@@ -10,6 +10,12 @@ Jump to a day: [[Changelog#2026-12-22|2026-12-22]] · [[Changelog#2026-12-21|202
 
 # 2026-12-22
 
+## 2026-12-22 – Mountain moved up behind the pens
+- What: on the branch `claude/starting-area` (not merged), the south mountain now stands 12 studs behind the six pens, and the pens moved 4 studs back. The empty field is gone, so the hub is 448 x 144 studs. Updated [[Starting Area]].
+- Who asked: Matthew.
+- Where: synced into the "Scroll For Memes" place, not published.
+- Checked: loaded the game and spawned fine. No holes in the floor or gaps in the mountain, nothing overlaps the pens. Selene and StyLua pass. Not tested on a phone. The vault check was not run (no Node on this PC).
+
 ## 2026-12-22 – Pens moved near the scrolling area
 - What: on the branch `claude/starting-area` (not merged), moved the six pens and the spawn near the launch line, and removed the phone statue and the valley stairs. Updated [[Starting Area]] and [[Design Decisions]].
 - Who asked: Matthew. They also reported their character moving by itself when the game loads. No script in the place moves characters. The movement came from Claude's playtests, which walked the character around in the same Studio window.
