@@ -10,6 +10,12 @@ Jump to a day: [[Changelog#2026-12-23|2026-12-23]] · [[Changelog#2026-12-22|202
 
 # 2026-12-23
 
+## 2026-12-23 – 96 real memes in 3D with rarity labels
+- What: on the branch `claude/starting-area` (not merged), replaced the gray blocks with 3D models of 96 real memes, 8 per world, and put the rarity in its color above every walking meme. The meme index shows the same models. Filled in [[Content List]], and updated [[Memes and Rarities]] and [[Design Decisions]].
+- Who asked: Matthew, who approved the list.
+- Where: synced into the "Scroll For Memes" place, not published.
+- Checked: looked at all 96 in Studio. In a test run they walked through the tunnels with a label each, and the index showed 96 of 96. 20 specs pass, and Selene, StyLua and luau-lsp pass. Not tested on a phone. The vault check was not run (no Node on this PC).
+
 ## 2026-12-23 – Meme index
 - What: on the branch `claude/starting-area` (not merged), added the Index button and the meme index. Cards show the 3D models, which are still gray blocks until the real memes are made. Added the Studio-only chat command `/findmeme`. Updated [[UI and Screens]] and [[Design Decisions]].
 - Who asked: Matthew, who approved the mockup and wants 3D renders of the memes on the cards, not pictures of animals.

@@ -19,6 +19,12 @@ Format:
 - Affects: [[note links]]
 ```
 
+## 2026-12-23 – Real memes and brainrots, 96 in total
+- Decided: the memes are real ones from 2024 to 2026, exactly 96, 8 per world with no repeats. Tralalero Tralala is in. Tung Tung Tung Sahur, Moo Deng, Punch the Monkey, 67 and Steve the orange fish are out.
+- Why: Matthew did not want invented names, and wants nothing inappropriate or against the Roblox rules. The ones left out had possible owner, real-person or meaning problems.
+- By: Matthew. Claude picked which world and rarity each meme has, and how the models look.
+- Affects: [[Content List]], [[Memes and Rarities]]
+
 ## 2026-12-23 – Meme index with 3D memes
 - Decided: an Index button on the side of the screen opens a list of the memes in each world. Cards show 3D renders of the memes, not pictures of animals. Memes not caught yet are black shapes.
 - Why: Matthew asked for it, with screenshots of a reference game.
@@ -28,7 +34,7 @@ Format:
 ## 2026-12-23 – Eight memes per world, tunnel to tunnel
 - Decided: each of the 12 worlds has 8 different memes, with rarer mixes farther out. They walk from one tunnel to the one across, first tunnels left to right, second right to left, and disappear if nobody catches them. The rarity shows above each meme in its color.
 - Why: Matthew asked for it, with a screenshot of a reference game.
-- By: Matthew. Names, exact chances and the look are Claude's proposal and not approved yet.
+- By: Matthew. The exact chances are Claude's proposal.
 - Affects: [[Memes and Rarities]], [[Starting Area]], [[Scroll to Catch]]
 
 ## 2026-12-23 – Three leaderboards on the mountain
