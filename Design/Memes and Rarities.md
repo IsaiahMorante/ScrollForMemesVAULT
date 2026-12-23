@@ -34,6 +34,6 @@ Matthew's rule, 2026-12-23: each of the 12 worlds has 8 different memes.
 - For catching, on the server: `MemeServerService:GetMemePosition(id)` says where a meme is, and `RemoveMeme(id)` takes it away and returns its name, or nil if it is already gone. Then add 1 to MemesCaught, see [[Leaderboards]].
 
 ## Open questions
-- Names, chances and look: proposed to Matthew on 2026-12-23, waiting for approval. Mockup:
+- 2026-12-23: Matthew wants real memes from 2024 to 2026 instead of the invented names: 96, no repeats, all 3D, and none that are inappropriate or against the Roblox rules. If one is doubtful, ask Matthew first. Claude proposed a list, waiting for approval. The chances and blocky look were shown and not commented on. Mockup of the look:
 
 ![[memes-mockup.jpg]]
