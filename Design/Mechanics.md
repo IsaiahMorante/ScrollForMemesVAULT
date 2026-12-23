@@ -13,5 +13,6 @@ Every mechanic in the game, one line each. A mechanic with more than a few lines
 | Mechanic | What it does | Note | Status |
 | --- | --- | --- | --- |
 | Scroll to catch | Time a scroll on the phone to catch a walking meme | [[Scroll to Catch]] | Planned |
+| Memes walk between tunnels | Memes of different rarities cross the valley in every world | [[Memes and Rarities]] | Planned |
 
 Status values: Idea, Planned, Built, Cut.

@@ -19,6 +19,12 @@ Format:
 - Affects: [[note links]]
 ```
 
+## 2026-12-23 – Eight memes per world, tunnel to tunnel
+- Decided: each of the 12 worlds has 8 different memes, with rarer mixes farther out. They walk from one tunnel to the one across, first tunnels left to right, second right to left, and disappear if nobody catches them. The rarity shows above each meme in its color.
+- Why: Matthew asked for it, with a screenshot of a reference game.
+- By: Matthew. Names, exact chances and the look are Claude's proposal and not approved yet.
+- Affects: [[Memes and Rarities]], [[Starting Area]], [[Scroll to Catch]]
+
 ## 2026-12-23 – Three leaderboards on the mountain
 - Decided: three boards, Scroll Power, Money Generated and Memes Caught, flush against one of the mountains. Each shows the top 10 of all time.
 - Why: Matthew asked for them, to be ready before the systems that earn the stats exist.

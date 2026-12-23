@@ -10,6 +10,12 @@ Jump to a day: [[Changelog#2026-12-23|2026-12-23]] · [[Changelog#2026-12-22|202
 
 # 2026-12-23
 
+## 2026-12-23 – Memes walk between the tunnels
+- What: on the branch `claude/starting-area` (not merged), memes now spawn in all 12 worlds and walk from tunnel to tunnel, first tunnels left to right and second right to left. They are plain gray blocks until Matthew approves the look. Added [[Memes and Rarities]], and updated [[Starting Area]], [[Mechanics]] and [[Design Decisions]].
+- Who asked: Matthew.
+- Where: synced into the "Scroll For Memes" place, not published.
+- Checked: in a Studio test run all 24 tunnel pairs sent memes the right way. 19 specs pass, and Selene, StyLua and luau-lsp pass. Not tested on a phone. The vault check was not run (no Node on this PC).
+
 ## 2026-12-23 – Three leaderboards on the hub's mountain
 - What: on the branch `claude/starting-area` (not merged), built the Scroll Power, Money Generated and Memes Caught boards against the mountain west of the launch line, and cleared two trees and the small plants in front. Added a Studio-only chat command, `/addstat MemesCaught 5`, to try them. Updated [[Leaderboards]], [[Starting Area]], [[UI and Screens]] and [[Design Decisions]].
 - Who asked: Matthew, who approved the mockup.

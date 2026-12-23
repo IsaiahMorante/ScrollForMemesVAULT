@@ -27,7 +27,7 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 - Players can drop in, but the floor is too deep to jump back up. The ledges on the sides are 20 studs above the hub, too high to jump on.
 - The mountains on both sides rise in steps of 8 studs to 36 studs, the same height as the hub's mountain, and the two slope into each other at the launch line.
 - 12 worlds of 80 studs each, nearest first: Meadow, Blossom, Savanna, Jungle, Desert, Snow, Swamp, Ocean, Mushroom, Candy, Volcano, Crystal. Matthew asked for many worlds. Claude picked the names, themes and order, so they are open to change.
-- The middle 50 studs or so stay clear for walking memes. Each world has four cave mouths in its walls, decoration only.
+- The middle 50 studs or so stay clear for walking memes. Each world has two pairs of tunnels in its walls, and memes walk between them, see [[Memes and Rarities]].
 
 ![[starting-area-valley.jpg]]
 ![[starting-area-launch-line.jpg]]
