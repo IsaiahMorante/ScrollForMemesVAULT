@@ -11,7 +11,8 @@ Three leaderboards Matthew asked for on 2026-12-23: Scroll Power, Money Generate
 
 ## State
 - The counting, saving and ranking code is on the branch `claude/starting-area` (not merged).
-- The boards players see are not built. Matthew decided they go flush against one of the mountains. The look is waiting for their approval.
+- The boards are built, against the mountain west of the launch line. The map script places parts tagged `LeaderboardScreen` with a `StatName` attribute, and `_LeaderboardScreens` fills them in.
+- To try them, press Play in Studio and type `/addstat MemesCaught 5` in chat. The command does not exist outside Studio.
 - Nothing in the game earns these stats yet.
 
 ## Feed a stat
@@ -25,7 +26,7 @@ LeaderboardServerService:SetStat(player, "ScrollPower", newPower)
 
 - `AddStat` is for totals that only grow. `SetStat` replaces the number, so it can go down.
 - Saving and ranking happen by themselves. Don't add another save for these three.
-- The code is `Modules/Systems/Progression/LeaderboardSystem`. The list of stats is in `_LeaderboardSetup`.
+- The code is `Modules/Systems/Progression/LeaderboardSystem`. The list of stats, with colors, is in `LeaderboardCatalog`.
 - For the boards: `GetTopEntries(name)` returns the top 10, and `EntriesChanged` fires when it changes.
 
 ## How it saves

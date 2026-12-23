@@ -2,7 +2,7 @@
 tags: [design]
 category: "Design"
 status: Draft
-updated: "2026-12-19"
+updated: "2026-12-23"
 ---
 # UI and Screens
 
@@ -13,6 +13,7 @@ Every screen and HUD element, what it shows and when. Most Roblox players are on
 | Screen | What it shows | Opened by | Status |
 | --- | --- | --- | --- |
 | HUD | | always on | Idea |
+| Leaderboards | Three boards in the world: the top 10 of all time for Scroll Power, Money Generated and Memes Caught. Gold, silver and bronze for the top 3. See [[Leaderboards]]. | always visible in the hub | Built |
 | Start screen | Dark full-screen background, the title "Scroll For Memes", a big green Play button and a smaller Settings button under it. Play fades the screen out and starts the game. No music, sound effects or other animation. | joining the game | Built |
 
 Status values: Idea, Planned, Built, Cut.

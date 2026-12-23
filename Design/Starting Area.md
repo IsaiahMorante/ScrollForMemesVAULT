@@ -2,7 +2,7 @@
 tags: [design]
 category: "Design"
 status: Built
-updated: "2026-12-22"
+updated: "2026-12-23"
 ---
 # Starting Area
 
@@ -17,6 +17,7 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 - Six fenced meme pens in one row near the scrolling area, 50 studs back from the orange launch line and right in front of the south mountain, 24 x 32 studs each with 12 studs between them. Caught memes will go there. Each has its own color, a gate facing the valley, and a blank board.
 - A path runs past the pen gates. Spawn is between the pens and the launch line, facing the valley.
 - The west and east gateways and their rock piles were removed on 2026-12-22. A new area would need an opening cut in the cliffs again.
+- Three leaderboards stand flush against the mountain west of the launch line, facing the pens. See [[Leaderboards]].
 - There are no shop spots, and no open field for them since the mountain moved up behind the pens on 2026-12-22.
 
 ![[starting-area-pens.jpg]]

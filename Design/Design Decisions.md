@@ -2,7 +2,7 @@
 tags: [design]
 category: "Design"
 status: Draft
-updated: "2026-12-22"
+updated: "2026-12-23"
 ---
 # Design Decisions
 
@@ -18,6 +18,12 @@ Format:
 - By: who decided.
 - Affects: [[note links]]
 ```
+
+## 2026-12-23 – Three leaderboards on the mountain
+- Decided: three boards, Scroll Power, Money Generated and Memes Caught, flush against one of the mountains. Each shows the top 10 of all time.
+- Why: Matthew asked for them, to be ready before the systems that earn the stats exist.
+- By: Matthew, who approved the mockup. Claude picked which mountain, the colors and the top 10.
+- Affects: [[Leaderboards]], [[Starting Area]], [[UI and Screens]]
 
 ## 2026-12-22 – Valley mountains as high as the hub's mountain
 - Decided: the mountains along the valley are the same height as the hub's mountain, while the valley floor stays deep, 16 studs below the hub. The first tunnels are about 46 studs from the launch line instead of 30.

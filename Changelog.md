@@ -10,6 +10,12 @@ Jump to a day: [[Changelog#2026-12-23|2026-12-23]] · [[Changelog#2026-12-22|202
 
 # 2026-12-23
 
+## 2026-12-23 – Three leaderboards on the hub's mountain
+- What: on the branch `claude/starting-area` (not merged), built the Scroll Power, Money Generated and Memes Caught boards against the mountain west of the launch line, and cleared two trees and the small plants in front. Added a Studio-only chat command, `/addstat MemesCaught 5`, to try them. Updated [[Leaderboards]], [[Starting Area]], [[UI and Screens]] and [[Design Decisions]].
+- Who asked: Matthew, who approved the mockup.
+- Where: synced into the "Scroll For Memes" place, not published.
+- Checked: Matthew tried the boards in Studio and said they work. 14 specs pass, and Selene, StyLua and luau-lsp pass. Saving between sessions is not tested, because Studio access to API services was off when last checked. Not tested on a phone. The vault check was not run (no Node on this PC).
+
 ## 2026-12-23 – Leaderboard counting and saving
 - What: added the code that counts, saves and ranks Scroll Power, Money Generated and Memes Caught, on the branch `claude/starting-area` (not merged). The boards themselves are not built, their look is waiting for Matthew's approval. Added [[Leaderboards]].
 - Who asked: Matthew, who also decided the boards go flush against one of the mountains.
