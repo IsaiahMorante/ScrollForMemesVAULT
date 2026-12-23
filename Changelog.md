@@ -10,6 +10,12 @@ Jump to a day: [[Changelog#2026-12-22|2026-12-22]] · [[Changelog#2026-12-21|202
 
 # 2026-12-22
 
+## 2026-12-22 – Taller valley mountains, first tunnels farther out
+- What: on the branch `claude/starting-area` (not merged), the valley mountains are now as high as the hub's mountain and slope into it at the launch line. The first tunnels are about 46 studs from the line. The floor was raised for a short while, then put back at 16 studs below the hub. Updated [[Starting Area]] and [[Design Decisions]].
+- Who asked: Matthew, with screenshots.
+- Where: synced into the "Scroll For Memes" place, not published.
+- Checked: looked at it in Studio and loaded the game. No holes in the floor. Selene and StyLua pass. Players who drop into the valley can't jump back up. Not tested on a phone. The vault check was not run (no Node on this PC).
+
 ## 2026-12-22 – Whole map at half the size
 - What: on the branch `claude/starting-area` (not merged), scaled the map, the stud texture and the spawn pad to one half. Same layout. The sizes in older entries are from before this. Updated [[Starting Area]] and [[Design Decisions]].
 - Who asked: Matthew, with a screenshot of their character at a pen.

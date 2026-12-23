@@ -19,6 +19,12 @@ Format:
 - Affects: [[note links]]
 ```
 
+## 2026-12-22 – Valley mountains as high as the hub's mountain
+- Decided: the mountains along the valley are the same height as the hub's mountain, while the valley floor stays deep, 16 studs below the hub. The first tunnels are about 46 studs from the launch line instead of 30.
+- Why: Matthew said the first tunnel was too close to see well, and that the hub's mountain looked weird because it just dropped.
+- By: Matthew, who first asked to raise the whole world, then to lower the floor again without the mountains. Claude picked the distances.
+- Affects: [[Starting Area]]
+
 ## 2026-12-22 – Map at half the size
 - Decided: everything built so far is half as big, so it looks natural next to a character. The layout stays the same.
 - Why: Matthew saw their character next to a pen and everything looked too big.

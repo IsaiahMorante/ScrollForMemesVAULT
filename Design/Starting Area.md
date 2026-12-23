@@ -22,12 +22,14 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 ![[starting-area-pens.jpg]]
 
 ## Valley
-- Starts at the orange launch line on the hub's north edge. The floor is 16 studs below the hub, 80 wide and 960 long.
-- Players can drop in. There is no way to walk back up since the stairs were removed on 2026-12-22.
+- Starts at the orange launch line on the hub's north edge. The floor is 16 studs below the hub, 80 wide and 976 long. The first 16 studs are extra ground, so the first tunnels are about 46 studs from the line and easy to see.
+- Players can drop in, but the floor is too deep to jump back up. The ledges on the sides are 20 studs above the hub, too high to jump on.
+- The mountains on both sides rise in steps of 8 studs to 36 studs, the same height as the hub's mountain, and the two slope into each other at the launch line.
 - 12 worlds of 80 studs each, nearest first: Meadow, Blossom, Savanna, Jungle, Desert, Snow, Swamp, Ocean, Mushroom, Candy, Volcano, Crystal. Matthew asked for many worlds. Claude picked the names, themes and order, so they are open to change.
 - The middle 50 studs or so stay clear for walking memes. Each world has four cave mouths in its walls, decoration only.
 
 ![[starting-area-valley.jpg]]
+![[starting-area-launch-line.jpg]]
 ![[starting-area-far-worlds.jpg]]
 
 ## How it is built
@@ -35,7 +37,7 @@ The map players join: a hub, and a long sunken valley of worlds where the memes 
 - `tools/map/build-starting-area.luau` writes `StartingArea.rbxm`. `tools/map/worlds.luau` lists the worlds: add an entry to add a world. Run `lune run tools/map/build-starting-area` after a change.
 - `SCALE` in the build script resizes the whole map at once. It is 0.5, so a pen fence is about 3 studs tall next to a 5-stud character. The numbers in the script are map units, twice the studs in this note.
 - Don't edit StartingArea by hand in Studio. The next run or sync replaces it.
-- About 2,900 parts. The stud look comes from two materials in MaterialService, `Studs` and `StudsChecker`.
+- About 3,100 parts. The stud look comes from two materials in MaterialService, `Studs` and `StudsChecker`.
 
 ## Open questions
 - Should players be able to go down into the valley, and how do they get back up?
